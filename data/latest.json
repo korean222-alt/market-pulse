@@ -1,15 +1,15 @@
 {
   "schemaVersion": 4,
-  "status": "not_ready",
-  "updateReady": false,
-  "generatedAt": "2026-12-24 02:05:56 KST",
-  "tradeDate": "2026-12-24",
+  "status": "partial",
+  "updateReady": true,
+  "generatedAt": "2026-12-25 00:58:03 KST",
+  "tradeDate": "2026-12-25",
   "source": "KRX Data Marketplace direct JSON",
   "notice": "KRX 직접수집 버전입니다. 실패 항목은 가짜값 없이 null 또는 수집 불가로 표시합니다. 투자 권유가 아닙니다.",
   "alert": {
     "level": 1,
     "label": "보통",
-    "message": "수급 다이버전스 점수 0점 · 보통 구간"
+    "message": "수급 다이버전스 점수 0.0점 · 보통 구간"
   },
   "market": [
     {
@@ -54,12 +54,71 @@
     }
   ],
   "divergence": {
-    "score": 0,
+    "score": 0.0,
     "level": 1,
-    "details": {},
-    "availableWeights": {}
+    "details": {
+      "sellDays": 0,
+      "individualTotalEok": 0.0,
+      "creditGrowthPct": null,
+      "avgRatioDropPctp": null
+    },
+    "availableWeights": {
+      "foreign_sell_days": 0.538,
+      "indiv_net_buy": 0.462
+    }
   },
-  "weekly": [],
+  "weekly": [
+    {
+      "date": "12-19",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false
+    },
+    {
+      "date": "12-20",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false
+    },
+    {
+      "date": "12-21",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false
+    },
+    {
+      "date": "12-22",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false
+    },
+    {
+      "date": "12-23",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false
+    },
+    {
+      "date": "12-24",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false
+    },
+    {
+      "date": "12-25",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false,
+      "today": true
+    }
+  ],
   "foreign": {
     "005930": {
       "name": "삼성전자",
@@ -99,53 +158,17 @@
     "note": "이번 KRX 직접수집 버전에서는 백테스트를 아직 연결하지 않았습니다."
   },
   "debug": {
-    "kospiHistoryCount": 0,
+    "kospiHistoryCount": 14,
     "tickerHistoryCount": {
-      "005930": 0,
-      "000660": 0
+      "005930": 14,
+      "000660": 14
     },
     "unitNote": "수급 금액은 KRX 원자료 단위를 억원으로 자동 추정했습니다."
   },
   "errors": [
-    "market flow 20261216 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261216: no parsable KRX output",
-    "stock flow 000660 20261216: no parsable KRX output",
-    "market flow 20261217 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261217 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261217: no parsable KRX output",
-    "stock flow 000660 20261217: no parsable KRX output",
-    "market flow 20261218 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261218 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261218: no parsable KRX output",
-    "stock flow 000660 20261218: no parsable KRX output",
-    "market flow 20261219 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261219 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261219: no parsable KRX output",
-    "stock flow 000660 20261219: no parsable KRX output",
-    "market flow 20261220 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261220 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261220: no parsable KRX output",
-    "stock flow 000660 20261220: no parsable KRX output",
-    "market flow 20261221 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261221 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261221: no parsable KRX output",
-    "stock flow 000660 20261221: no parsable KRX output",
-    "market flow 20261222 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261222 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261222: no parsable KRX output",
-    "stock flow 000660 20261222: no parsable KRX output",
-    "market flow 20261223 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261223 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261223: no parsable KRX output",
-    "stock flow 000660 20261223: no parsable KRX output",
-    "market flow 20261224 dbms/MDC/STAT/standard/MDCSTAT02201: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "market flow 20261224 dbms/MDC/STAT/standard/MDCSTAT02301: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "stock flow 005930 20261224: no parsable KRX output",
-    "stock flow 000660 20261224: no parsable KRX output",
-    "price table: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "foreign ratio 005930: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "foreign ratio 005930: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "foreign ratio 000660: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-    "foreign ratio 000660: HTTPError: 400 Client Error: Bad Request for url: https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
+    "foreign ratio 005930: JSONDecodeError: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n \r\n\r\n\r\n<html>\r\n<head>\r\n  <title>에러페이지 - 한국거래소 | Data Marketplace</title>\r\n  <meta charset=\"utf-8\">\r\n  ",
+    "foreign ratio 005930: JSONDecodeError: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n \r\n\r\n\r\n<html>\r\n<head>\r\n  <title>에러페이지 - 한국거래소 | Data Marketplace</title>\r\n  <meta charset=\"utf-8\">\r\n  ",
+    "foreign ratio 000660: JSONDecodeError: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n \r\n\r\n\r\n<html>\r\n<head>\r\n  <title>에러페이지 - 한국거래소 | Data Marketplace</title>\r\n  <meta charset=\"utf-8\">\r\n  ",
+    "foreign ratio 000660: JSONDecodeError: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n \r\n\r\n\r\n<html>\r\n<head>\r\n  <title>에러페이지 - 한국거래소 | Data Marketplace</title>\r\n  <meta charset=\"utf-8\">\r\n  "
   ]
 }
