@@ -2,8 +2,8 @@
   "schemaVersion": 4,
   "status": "ok",
   "updateReady": true,
-  "generatedAt": "2026-12-30 01:50:01 KST",
-  "tradeDate": "2026-12-30",
+  "generatedAt": "2026-12-31 01:38:58 KST",
+  "tradeDate": "2026-12-31",
   "source": "KRX Data Marketplace direct JSON",
   "notice": "KRX 직접수집 버전입니다. 실패 항목은 가짜값 없이 null 또는 수집 불가로 표시합니다. 투자 권유가 아닙니다.",
   "alert": {
@@ -69,13 +69,6 @@
   },
   "weekly": [
     {
-      "date": "12-24",
-      "foreign": 0.0,
-      "individual": 0.0,
-      "score": 0.0,
-      "danger": false
-    },
-    {
       "date": "12-25",
       "foreign": 0.0,
       "individual": 0.0,
@@ -112,6 +105,13 @@
     },
     {
       "date": "12-30",
+      "foreign": 0.0,
+      "individual": 0.0,
+      "score": 0.0,
+      "danger": false
+    },
+    {
+      "date": "12-31",
       "foreign": 0.0,
       "individual": 0.0,
       "score": 0.0,
